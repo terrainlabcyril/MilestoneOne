@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Our Solar System Through Data</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=MedievalSharp&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+        <img src="./images/botanical-tree-logo-symbol-organic-growth_1017-61852.avif" alt="" width="35" height="35" aria-hidden="true" alt="logo">
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Planetary Data -->
+    <section class="planet">
+      <div class="container">
+        <h1>Explore Our Solar System Through Data</h1>
+        <p>Discover how scientists measure, compare and map the planets. From mass and gravity to diameter and density, planetary data tells the story of how our solar system works.</p>
+        <p class="planet-links">
+          <a href="#facts">Planetary Facts</a>
+          <a href="#contact">Contact Us</a>
+        </p>
+      </div>
+    </section>
+    <hr>
+
+    <!-- Section 1: video -->
+    <section class="section" id="data">
+      <div class="container">
+        <h2>How Planetary Data Helps Us Understand Space</h2>
+        <p>Planetary science relies heavily on images. Comparing <strong>mass, diameter, gravity,</strong> and <strong>density</strong> lets researchers learn how planets form, evolve and behave in their orbits.</p>
+        <div class="media media-video">
+            <video controls poster="./images/alex-cao-0yJ8Kdgw-C4-unsplash.jpg" autoplay muted loop>
+                <source src="./media/17303819-hd_1920_1080_30fps.mp4" type="video/mp4" width="640" height="360">
+                <p>Your browser does not support HTML5 video. Here is a <a href="video/planetary-data.mp4">link to the video</a> instead.</p>
+            </video>
+        </div>
+      </div>
+    </section>
+    <hr>
+
+    <!-- Section 2: image -->
+    <section class="section" id="visualizing">
+      <div class="container">
+        <h2>Visualizing the Differences Between Planets</h2>
+        <p>Each planet is unique in size, composition and atmosphere. Visual comparisons make it easier to see how small Mercury is next to Jupiter, or how dense Earth is compared with Saturn.</p>
+        <figure class="media media-image">
+          <img src="./images/florian-hahn-UNiAiRe4GBk-unsplash.jpg" alt="size comparison of the planets" width="600" height="400">
+          <figcaption>Hills</figcaption>
+        </figure>
+      </div>
+    </section>
+    <hr>
+
+    <!-- Section 3: table -->
+    <section class="section" id="facts">
+      <div class="container">
+        <h2>Planetary Facts at a Glance</h2>
+        <p>Below is a quick-reference table of the main bodies in our solar system. The table highlights key figures and groups each body by type for easy comparison.</p>
+        <p class="note">Data gathered from published planetary fact sheets. Moon counts are approximate.</p>
+
+        <div class="table-wrap">
+          <table class="planetary-facts" summary="Key facts about the planets of the solar system" border="1">
+            <caption class="visually-hidden">Key facts about the planets of the solar system</caption>
+            <thead>
+              <tr>
+                <th scope="col" colspan="2">Type</th>
+                <th scope="col">Planet</th>
+                <th scope="col">Mean Distance (AU)</th>
+                <th scope="col">Diameter (km)</th>
+                <th scope="col">Gravity (m/s²)</th>
+                <th scope="col">Known Moons</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Terrestrial -->
+              <tr>
+                <th scope="rowgroup" colspan="2" rowspan="4">Terrestrial Planets</th>
+                <th scope="row">Mercury</th>
+                <td>0.39</td><td>4,879</td><td>3.7</td><td>0</td>
+              </tr>
+              <tr><th scope="row">Venus</th><td>0.72</td><td>12,104</td><td>8.9</td><td>0</td></tr>
+              <tr><th scope="row">Earth</th><td>1.00</td><td>12,742</td><td>9.8</td><td>1</td></tr>
+              <tr><th scope="row">Mars</th><td>1.52</td><td>6,779</td><td>3.7</td><td>2</td></tr>
+
+              <!-- Giants -->
+              <tr>
+                <th scope="rowgroup" rowspan="4">Giant Planets</th>
+                <th scope="rowgroup" rowspan="2">Gas Giants</th>
+                <th scope="row">Jupiter</th>
+                <td>5.20</td><td>139,820</td><td>24.8</td><td>95</td>
+              </tr>
+              <tr><th scope="row">Saturn</th><td>9.58</td><td>116,460</td><td>10.4</td><td>146</td></tr>
+              <tr>
+                <th scope="rowgroup" rowspan="2">Ice Giants</th>
+                <th scope="row">Uranus</th>
+                <td>19.22</td><td>50,724</td><td>8.9</td><td>28</td>
+              </tr>
+              <tr><th scope="row">Neptune</th><td>30.05</td><td>49,244</td><td>11.2</td><td>16</td></tr>
+
+              <!-- Dwarf -->
+              <tr>
+                <th scope="rowgroup" colspan="2">Dwarf Planets</th>
+                <th scope="row">Pluto</th>
+                <td>39.48</td><td>2,377</td><td>0.62</td><td>5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2>Have Questions About Planetary Science?</h2>
+        <p>Interested in learning more about space, astronomy, or how planetary data is collected? Send us a message and we'll get back to you.</p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="field">
+            <label for="full-name">Full name*</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Your Full Name" minlength="10" maxlength="20" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="city">City*</label>
+            <select id="city" name="city" required>
+              <option value="" selected disabled>Select a city</option>
+              <option>New York</option>
+              <option>Los Angeles</option>
+              <option>Chicago</option>
+              <option>Lagos</option>
+              <option>Port Harcourt</option>
+              <option>Abuja</option>
+              <option>Uyo</option>
+              <option>Warri</option>
+              <option>Enugu</option>
+              <option>Awka</option>
+              <option>Asaba</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number*</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter a valid phone number" maxlength="11" required>
+          </div>
+
+          <div class="field">
+            <label for="message">Message*</label>
+            <textarea id="message" name="message" rows="5" placeholder="Type your message" minlength="20" maxlength="100" required></textarea>
+            <medium class="hint"></medium>
+          </div>
+
+          <fieldset class="field">
+            <legend>How should we contact you?</legend>
+            <label class="choice"><input type="radio" name="contact-method" value="email" checked> Email</label>
+            <label class="choice"><input type="radio" name="contact-method" value="phone"> Phone</label>
+            <label class="choice"><input type="radio" name="contact-method" value="text"> Text</label>
+          </fieldset>
+
+          <fieldset class="field1">
+            <legend>How did you hear about us?</legend>
+            <label class="choice"><input type="checkbox" name="contact-time" value="facebook" checked> Facebook</label>
+            <label class="choice"><input type="checkbox" name="contact-time" value="instagram"> Instagram</label>
+            <label class="choice"><input type="checkbox" name="contact-time" value="twitter"> Twitter</label>
+          </fieldset>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h2>About</h2>
+      <ul class="footer-links">
+        <li><a href="#">Planetary Facts</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Space Missions</a></li>
+        <li><a href="#">Guides</a></li>
+      </ul>
+      <p class="legal">
+        <span>©2026 Terrainlab</span>
+        <span>Designed by Cyril Ebuka</span>
+        <span>All rights reserved</span>
+      </p>
+      <p class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
